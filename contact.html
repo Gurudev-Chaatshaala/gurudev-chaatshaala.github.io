@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact & Orders | Gurudev Chaatshaala, Hinganghat</title>
+  <meta name="description" content="Contact Gurudev Chaatshaala — call 093072 34221, send an order or party enquiry on WhatsApp, or get directions.">
+  <meta name="theme-color" content="#b3121f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Gurudev Chaatshaala home">
+        <span class="brand-small">Gurudev</span>
+        <span class="brand-big">Chaatshaala</span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" data-page="index.html">Home</a></li>
+        <li><a href="menu.html" data-page="menu.html">Menu</a></li>
+        <li><a href="about.html" data-page="about.html">About</a></li>
+        <li><a href="contact.html" data-page="contact.html">Contact</a></li>
+        <li><a class="nav-call" href="tel:+919307234221">📞 Call now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-banner">
+      <div class="container">
+        <h1>Contact &amp; Orders</h1>
+        <p>Place an order, ask about party orders, or just say hi.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2" style="align-items:start">
+        <div class="form-card">
+          <h2 style="font-size:1.7rem">Send us a message</h2>
+          <p style="color:var(--muted)">Fill this in and it opens WhatsApp with your message ready to send.</p>
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Your name *</label>
+                <input id="name" name="name" type="text" autocomplete="name" required>
+                <span class="error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="phone">Mobile number *</label>
+                <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="98XXXXXXXX" required>
+                <span class="error" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="type">This is about *</label>
+                <select id="type" name="type" required>
+                  <option value="">Choose one…</option>
+                  <option>Order</option>
+                  <option>Party / bulk order</option>
+                  <option>General question</option>
+                  <option>Feedback</option>
+                </select>
+                <span class="error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="people">People / plates</label>
+                <input id="people" name="people" type="number" min="1" max="500" placeholder="e.g. 4">
+                <span class="error"></span>
+              </div>
+            </div>
+            <div class="field" id="dish-field">
+              <label for="dish">Dish</label>
+              <select id="dish" name="dish">
+                <option value="">Pick a dish (optional)</option>
+              </select>
+              <span class="error"></span>
+            </div>
+            <div class="field">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" placeholder="e.g. 2 plates pani puri, extra teekha, pickup at 7:30 PM" required></textarea>
+              <span class="error" aria-live="polite"></span>
+            </div>
+            <button class="btn btn-red" type="submit" style="width:100%">Send on WhatsApp</button>
+            <div id="form-status" class="form-status" role="status"></div>
+          </form>
+        </div>
+
+        <div>
+          <ul class="info-list">
+            <li><span class="ico" aria-hidden="true">📍</span><div><strong>Address</strong>Gurunanak Ward, Sindhi Colony, Hinganghat, Maharashtra 442301<br><button type="button" class="copy-btn" data-copy-address>Copy address</button></div></li>
+            <li><span class="ico" aria-hidden="true">📞</span><div><strong>Phone</strong><a href="tel:+919307234221">093072 34221</a></div></li>
+            <li><span class="ico" aria-hidden="true">🕙</span><div><strong>Hours</strong>Open till 10:00 PM</div></li>
+            <li><span class="ico" aria-hidden="true">💰</span><div><strong>Price</strong>₹1–200 per person</div></li>
+          </ul>
+          <div class="btn-row" style="margin-bottom:20px">
+            <a class="btn btn-red" href="tel:+919307234221">📞 Call now</a>
+            <a class="btn btn-outline-dark" href="https://www.google.com/maps/search/?api=1&query=Gurudev+Chaatshaala+Sindhi+Colony+Hinganghat" target="_blank" rel="noopener">Get directions</a>
+          </div>
+          <iframe class="map-frame" title="Map showing Gurudev Chaatshaala in Sindhi Colony, Hinganghat"
+            src="https://www.google.com/maps?q=Gurudev+Chaatshaala,+Sindhi+Colony,+Hinganghat,+Maharashtra+442301&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Gurudev Chaatshaala</h4>
+          <p>Fresh, tangy street-food chaat in the heart of Sindhi Colony, Hinganghat. Pure veg, pocket-friendly, made to order.</p>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li>Gurunanak Ward, Sindhi Colony</li>
+            <li>Hinganghat, Maharashtra 442301</li>
+            <li>Open till 10:00 PM</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Quick links</h4>
+          <ul>
+            <li><a href="menu.html">Full menu</a></li>
+            <li><a href="contact.html">Order / enquiry</a></li>
+            <li><a href="tel:+919307234221">Call 093072 34221</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Gurudev+Chaatshaala+Sindhi+Colony+Hinganghat" target="_blank" rel="noopener">Get directions</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year></span> Gurudev Chaatshaala. All rights reserved.</span>
+        <span>Website built as a student web-development project with the owner's permission.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="float-call" href="tel:+919307234221" aria-label="Call Gurudev Chaatshaala">📞</a>
+  <script src="js/menu-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
