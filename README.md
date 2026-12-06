@@ -2,7 +2,7 @@
 
 A website for **Gurudev Chaatshaala**, a chaat and street-food shop in Sindhi Colony, Hinganghat, Maharashtra. It was built as a web-development final project with the owner's permission.
 
-**Live site:** https://aiteam27-maker.github.io/gurudev-chaatshaala/
+**Live site:** https://gurudev-chaatshaala.github.io/
 
 ## Pages
 - `index.html`: Home (hero, highlights, popular dishes, Google rating, map)
