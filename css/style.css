@@ -332,9 +332,6 @@ select:focus-visible, textarea:focus-visible {
 @media (max-width: 720px) { .gallery { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 420px) { .gallery { grid-template-columns: 1fr; } }
 
-.photo-credits { margin: 18px 0 0; font-size: .75rem; color: var(--muted); text-align: center; line-height: 1.5; }
-.photo-credits a { color: var(--muted); }
-
 /* ---------- Form ---------- */
 .form-card { background: var(--white); border-radius: 22px; padding: 32px; box-shadow: var(--shadow); border: 1px solid var(--line); }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
